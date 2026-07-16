@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIVAGE — Coastal Living Essentials</title>
+  <meta name="description" content="RIVAGE crafts coastal living essentials — apparel, home, and accessories designed for slow days by the water." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="/" aria-label="RIVAGE home">RIVAGE</a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item has-mega">
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="mega-shop">
+              Shop
+              <span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-shop" role="region" aria-label="Shop categories">
+              <div class="mega-inner">
+                <div class="mega-col">
+                  <p class="mega-heading">Apparel</p>
+                  <ul>
+                    <li><a href="#featured">Linen shirts</a></li>
+                    <li><a href="#featured">Coastal knits</a></li>
+                    <li><a href="#featured">Swim &amp; cover</a></li>
+                    <li><a href="#featured">Outer layers</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <p class="mega-heading">Home</p>
+                  <ul>
+                    <li><a href="#categories">Bedding</a></li>
+                    <li><a href="#categories">Tableware</a></li>
+                    <li><a href="#categories">Lighting</a></li>
+                    <li><a href="#categories">Textiles</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <p class="mega-heading">Accessories</p>
+                  <ul>
+                    <li><a href="#featured">Bags</a></li>
+                    <li><a href="#featured">Hats</a></li>
+                    <li><a href="#featured">Footwear</a></li>
+                    <li><a href="#featured">Jewelry</a></li>
+                  </ul>
+                </div>
+                <a class="mega-feature" href="#promo">
+                  <div class="mega-feature-media" role="img" aria-label="Summer edit collection"></div>
+                  <div class="mega-feature-copy">
+                    <span class="mega-feature-label">Now open</span>
+                    <strong>The Summer Edit</strong>
+                    <span>Light layers for long evenings</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#categories">Collections</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about">Our Story</a>
+          </li>
+          <li class="nav-item">
+            <a href="#promo">Journal</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="#newsletter">Newsletter</a>
+        <a class="header-cta" href="#featured">Shop now</a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#categories">Shop</a>
+      <a href="#categories">Collections</a>
+      <a href="#about">Our Story</a>
+      <a href="#promo">Journal</a>
+      <a href="#featured">Shop now</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media" role="img" aria-label="Coastal shoreline at golden hour"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="brand-mark">RIVAGE</p>
+        <h1>Living shaped by the tide</h1>
+        <p class="hero-tagline">Coastal essentials for homes and wardrobes that breathe with the shore.</p>
+        <a class="btn btn-primary" href="#featured">Explore the collection</a>
+      </div>
+    </section>
+
+    <section class="categories" id="categories" aria-labelledby="categories-heading">
+      <div class="section-intro">
+        <h2 id="categories-heading">Shop by category</h2>
+        <p>Three paths into the Rivage world — each rooted in salt air and soft light.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category" href="#featured">
+          <div class="category-media category-apparel" role="img" aria-label="Linen apparel on a wooden hanger"></div>
+          <div class="category-meta">
+            <h3>Apparel</h3>
+            <span>Wear the coast</span>
+          </div>
+        </a>
+        <a class="category" href="#featured">
+          <div class="category-media category-home" role="img" aria-label="Sunlit coastal living room textiles"></div>
+          <div class="category-meta">
+            <h3>Home</h3>
+            <span>Spaces that rest</span>
+          </div>
+        </a>
+        <a class="category" href="#featured">
+          <div class="category-media category-accessories" role="img" aria-label="Woven bag and accessories on sand"></div>
+          <div class="category-meta">
+            <h3>Accessories</h3>
+            <span>Details that travel</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="featured" id="featured" aria-labelledby="featured-heading">
+      <div class="section-intro">
+        <h2 id="featured-heading">Featured pieces</h2>
+        <p>Four essentials chosen for texture, ease, and everyday coastal ritual.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <a href="#featured">
+            <div class="product-media product-1" role="img" aria-label="Stoneware pourer on linen"></div>
+            <h3>Tide Pourer</h3>
+            <p class="product-meta">Stoneware · $68</p>
+          </a>
+        </article>
+        <article class="product">
+          <a href="#featured">
+            <div class="product-media product-2" role="img" aria-label="Linen overshirt in seafoam"></div>
+            <h3>Drift Overshirt</h3>
+            <p class="product-meta">Linen · $148</p>
+          </a>
+        </article>
+        <article class="product">
+          <a href="#featured">
+            <div class="product-media product-3" role="img" aria-label="Woven beach tote"></div>
+            <h3>Harbor Tote</h3>
+            <p class="product-meta">Woven cane · $92</p>
+          </a>
+        </article>
+        <article class="product">
+          <a href="#featured">
+            <div class="product-media product-4" role="img" aria-label="Ceramic table lamp"></div>
+            <h3>Dusk Lamp</h3>
+            <p class="product-meta">Ceramic · $210</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="seo" id="about" aria-labelledby="seo-heading">
+      <div class="seo-copy">
+        <h2 id="seo-heading">Crafted for life beside the water</h2>
+        <p>
+          Rivage began with a simple question: what if everyday objects felt as calm as a morning walk along the shore?
+          We design apparel, home goods, and accessories for people who move between city rooms and open coastlines.
+          Every piece starts with honest materials — washed linen, salt-fired stoneware, cane, and soft cotton — chosen
+          for how they age, breathe, and catch light. Our makers work in small studios along the Pacific and Atlantic,
+          shaping forms that feel familiar on first touch and better with each season. We avoid trend noise in favor of
+          silhouettes that stay useful: an overshirt you throw on after swimming, a pourer that belongs on the breakfast
+          table, a tote that carries market fruit and weekend books. Sustainability for us is practical, not decorative —
+          fewer SKUs, longer wear, packaging that folds flat, and finishes that skip excess chemistry. Whether you are
+          furnishing a rental by the marina or packing light for a ferry weekend, Rivage is built to travel with you and
+          settle wherever the tide brings you home.
+        </p>
+      </div>
+      <div class="seo-media" role="img" aria-label="Artisan arranging coastal ceramics by a window"></div>
+    </section>
+
+    <section class="promo" id="promo" aria-labelledby="promo-heading">
+      <div class="promo-media" role="img" aria-label="Waves meeting a quiet beach at dusk"></div>
+      <div class="promo-content">
+        <h2 id="promo-heading">Members save 20% on the Summer Edit</h2>
+        <p>Join Rivage Notes for early access, coastal care guides, and a welcome offer on your first order.</p>
+        <a class="btn btn-light" href="#newsletter">Claim your offer</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="newsletter">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-footer" href="/">RIVAGE</a>
+        <p>Coastal living essentials for wardrobes and rooms that prefer salt air to noise.</p>
+        <div class="social" aria-label="Social media">
+          <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></svg>
+          </a>
+          <a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.2 9.3-.1-.8-.2-2 0-2.9.2-.8 1.3-5.4 1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.6 2-2.6.9 0 1.4.7 1.4 1.5 0 .9-.6 2.3-.9 3.5-.3 1.1.5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.2-3.8-3 0-4.9 2.3-4.9 4.8 0 .9.3 1.8.7 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.1.2-.3.1-1.2-.5-1.8-1.9-1.8-3.5 0-2.9 2.5-6.4 7.4-6.4 3.9 0 6.5 2.8 6.5 5.9 0 4-2.2 7-6.2 7-1.2 0-2.4-.7-2.8-1.4l-.8 2.9c-.3 1.1-1 2.4-1.5 3.2 1.3.4 2.6.6 4 .6 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+          </a>
+          <a href="https://twitter.com" aria-label="X" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-7.7 8.8L23 22h-6.2l-4.9-6.4L6.3 22H3.2l8.2-9.4L1 2h6.4l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="#categories">Shop</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#promo">Journal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <p class="footer-heading">Help</p>
+        <ul>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Sizing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <p class="footer-heading">Subscribe to our newsletter</p>
+        <p class="newsletter-note">Tide forecasts, new drops, and care notes — no clutter.</p>
+        <form class="newsletter-form" action="#" method="post">
+          <label class="visually-hidden" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Rivage Collective. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const header = document.querySelector(".site-header");
+      const toggle = document.querySelector(".menu-toggle");
+      const mobileNav = document.querySelector(".mobile-nav");
+      const megaTrigger = document.querySelector(".nav-trigger");
+
+      if (toggle && mobileNav) {
+        toggle.addEventListener("click", function () {
+          const open = mobileNav.hasAttribute("hidden");
+          if (open) {
+            mobileNav.removeAttribute("hidden");
+            toggle.setAttribute("aria-expanded", "true");
+            toggle.setAttribute("aria-label", "Close menu");
+          } else {
+            mobileNav.setAttribute("hidden", "");
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.setAttribute("aria-label", "Open menu");
+          }
+        });
+      }
+
+      if (megaTrigger) {
+        megaTrigger.addEventListener("click", function () {
+          const expanded = megaTrigger.getAttribute("aria-expanded") === "true";
+          megaTrigger.setAttribute("aria-expanded", String(!expanded));
+        });
+      }
+
+      let lastY = window.scrollY;
+      window.addEventListener("scroll", function () {
+        const y = window.scrollY;
+        header.classList.toggle("is-scrolled", y > 24);
+        header.classList.toggle("is-hidden", y > lastY && y > 120);
+        lastY = y;
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
